@@ -1,0 +1,25 @@
+name: Proposer une invention
+description: Une pastille à ajouter à l'arbre, sans écrire de code. English is welcome.
+title: "[Invention] "
+body:
+  - type: input
+    id: nom
+    attributes: {label: "Nom de l'invention"}
+    validations: {required: true}
+  - type: input
+    id: date
+    attributes: {label: "Date et inventeur", description: "Laissez vide si aucune source ne les donne."}
+  - type: input
+    id: parent
+    attributes: {label: "De quelle pastille part-elle ?"}
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes: {label: "Source", description: "L'adresse de la page, et ce qu'elle dit."}
+    validations: {required: true}
+  - type: input
+    id: photo
+    attributes: {label: "Photo libre", description: "Adresse sur Wikimedia Commons, si vous en connaissez une."}
+  - type: textarea
+    id: pourquoi
+    attributes: {label: "En quoi est-ce une glisse ?"}

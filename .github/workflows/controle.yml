@@ -1,0 +1,22 @@
+name: Contrôle de l'arbre
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      # Une proposition est contrôlée par le script du dépôt, pas par le sien.
+      - name: Reprendre le contrôle officiel
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: git show "$BASE:verifier_arbre.py" > verifier_arbre.py
+      - run: python3 verifier_arbre.py
