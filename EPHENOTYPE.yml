@@ -138,3 +138,158 @@ versions:
   retraits: []
   contestations: []
   attestations: []
+- version: 1.1.0
+  genotype:
+    enonce:
+      probleme: Situer le Techno-Dirt parmi les inventions humaines de la glisse sur l'eau, la terre,
+        la neige et dans l'air, et dire à qui il doit ses idées.
+      entrees:
+      - 'Demande de l''auteur du 2026-12-30 : la planche de surf à la racine, quatre branches (mer, terre,
+        neige, air), une page sans limites'
+      - Pages Wikipédia en anglais et en français, lues le 2026-12-30
+      - Site de Graeme Attey, lu le 2026-12-30
+      - Vidéos du YX ONE (2019) et de « Pipe Dream » (2015), citées et liées
+      - Un brevet américain, lu sur Google Patents le 2026-12-30 pour la fiche du YX ONE
+      contraintes:
+      - Une source liée pour chaque invention
+      - Distinguer ce que dit la source de ce que rapproche l'auteur
+      - Aucune photo sans licence libre ni crédit
+      critere_de_resolution: 'Le contrôle verifier_arbre.py répond « Arbre valide » : chaque invention
+        a un parent, une source, une image et son crédit.'
+    historique:
+      forme: complet
+      sommet: 26141a06914cab9bd22a36185c8c099afe217b80
+    schema_operatoire:
+    - Lister les inventions et choisir leur branche
+    - Relever les dates et les auteurs dans les sources
+    - Marquer chaque lien, plein s'il vient de la source, pointillé s'il est un rapprochement
+    - Placer les points en éventail, selon le nombre de branches filles
+    - Tracer en rouge les idées reprises par le Techno-Dirt
+    - Contrôler avec verifier_arbre.py
+    demonstration:
+      commandes:
+      - '{python} verifier_arbre.py'
+      attendu:
+      - 'Arbre valide : 147 pastilles, 7 idées reprises, 0 erreur(s)'
+      installation: []
+      environnement: Python 3.8 ou plus récent, sans rien à installer
+  ephenotype:
+    origine:
+      agent: Steven Nodock
+      cle_publique: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAx4GFK0ZhDpfhe8brL5eQtC+Wo6UDDmCXF62Ly+MdUU
+      production: mixte
+      systemes_automatises:
+      - 'Claude Opus 5.6 (session « Solon ») : recherche des sources, textes, dessin et code'
+      - 'Claude (session « Auguste ») : image de synthèse du Techno-Dirt'
+      acte_de_presence: null
+    sources:
+    - titre: Wikipédia, pages liées dans chaque fiche
+      provenance: https://en.wikipedia.org et https://fr.wikipedia.org
+      licence: faits et dates repris, textes réécrits
+    - titre: Site de Graeme Attey
+      provenance: https://graemeattey.com/
+      licence: 'tous droits réservés : cité et lié, aucune image reprise'
+    - titre: Photos des inventions
+      provenance: Wikimedia Commons
+      licence: propre à chaque photo, voir CREDITS.md
+    raisonnement:
+      choix:
+      - La planche de surf est à la racine par choix de l'auteur, pas par ancienneté
+      - Le Dirtsurfer est l'ancêtre direct du Techno-Dirt par inspiration
+      - Le Kitewing est placé près du kitesurf, à la demande de l'auteur, bien qu'il soit né sur la neige
+        et la glace
+      - 'La moto et ses disciplines sont ajoutées à la demande de l''auteur : piloter en dérapage est
+        une glisse'
+      - Une recherche de complétude a comparé l'arbre aux catégories de sports de Wikipédia, sans prétendre
+        à l'exhaustivité
+      - 'Six premières idées reprises par le Techno-Dirt, validées par l''auteur le 2026-12-30 : Kitewing,
+        monocycle, échasses à lames, arc à poulies, speed-sail et moto'
+      - Le YX ONE est ajouté à la demande de l'auteur, qui le cite parmi ses grandes influences ; son
+        image est un schéma dessiné pour l'arbre
+      - 'À la demande de l''auteur, le 2026-12-30 : le motocross est relié au Techno-Dirt pour la roue
+        à crampons ; le pneu à godets et la moto sur l''eau de Robbie Maddison sont ajoutés'
+      - Chaque proposition d'un tiers est relue par un modérateur ; seul l'auteur du Techno-Dirt pose
+        les liens rouges
+      - 'Version 1.1.0, à la demande de l''auteur le 2026-12-30 : les visages du skateur et de la surfeuse
+        sont floutés, et l''image d''attente du Techno-Dirt est remplacée par une nouvelle image de synthèse
+        de la session « Auguste »'
+      voies_ecartees:
+      - Un classement par date, qui cachait les ressemblances
+      - La photo du site de Graeme Attey, faute d'autorisation
+    contexte:
+      raison_d_etre: Montrer à tous la famille des inventions de la glisse, sur l'eau, la terre, la neige
+        et dans l'air, et rendre hommage à celles dont le Techno-Dirt s'inspire.
+      contexte: 'Demande de l''auteur du 30 décembre 2026, faite dans la journée avec une IA : il a choisi
+        la racine, les quatre branches, les ajouts et les idées reprises.'
+      limites:
+      - Dates issues surtout de Wikipédia, source secondaire ; un seul brevet lu, pour la fiche du YX
+        ONE
+      - Liste non exhaustive
+      - Les liens rouges et pointillés sont des rapprochements, pas des filiations techniques ou juridiques
+      - 'Image du Techno-Dirt : image de synthèse, mouvement imposé, non validé par essai'
+  revendication_phenotypique: Un arbre interactif et sans limites qui relie les inventions de la glisse
+    sur l'eau, la terre, la neige et dans l'air, de la planche de surf au Techno-Dirt, pour montrer ce
+    que chacune doit aux autres.
+  revendications:
+  - Un même arbre réunit 147 pastilles sur la glisse, réparties entre mer, terre, neige et air, et donne
+    pour chaque invention sa source et le crédit de son image.
+  - 'Le trait dit la nature du lien : plein pour une filiation donnée par la source, pointillé pour un
+    rapprochement de l''auteur, rouge pour une idée reprise par le Techno-Dirt.'
+  precisions:
+  - L'arbre revendique une présentation et un choix, pas les inventions qu'il montre.
+  juridiction: FR
+  traductions: {}
+  nouveaute:
+    methode: lzma2-64Mio/chemin ; fragments de 8 mots, 1024 plus petites empreintes sha256/64
+    etat_de_reference:
+      oeuvres_inscrites: 0
+      tete_du_registre: null
+    conclusion: 'Premiere oeuvre du registre : aucune anteriorite a comparer, la nouveaute relative est
+      acquise par defaut.'
+    proches: []
+    taille_du_chemin: 41732
+    chemin:
+    - commit: 44a1613ad66f
+      commits: 1
+      date: '2026-12-30'
+      sujet: Add the tree of gliding inventions
+      ajoute: 108922
+      gain: 29890
+      part: 0.716
+      tampon: via 4e8c4b0a943f
+    - commit: 4e8c4b0a943f
+      commits: 1
+      date: '2026-12-30'
+      sujet: 'Licence Éphénotype : 1.0.0 scellée'
+      ajoute: 35739
+      gain: 11742
+      part: 0.281
+      tampon: propre
+    - commit: 26141a06914c
+      commits: 1
+      date: '2026-12-30'
+      sujet: Blur two faces, update the Techno-Dirt image and link the online page
+      ajoute: 951
+      gain: 100
+      part: 0.002
+      tampon: null
+    sauts_a_expliquer:
+    - 44a1613ad66f
+    - 4e8c4b0a943f
+    etapes_sans_tampon:
+    - 26141a06914c
+  explication_des_sauts: Travail mené le 30 décembre 2026 en une suite d'échanges entre l'auteur et une
+    IA, dans un dossier de travail privé, puis ajouté ici en une fois.
+  engagements: []
+  perimetre_exclu:
+  - images/dirtsurfer.jpg
+  - images/dirtsurfer_pieces.jpg
+  - images/p/
+  tag_date:
+    tag: ephen-v1.1.0
+    tampons: refs/notes/horodatage
+  licence_equivalente: null
+  reserves: []
+  retraits: []
+  contestations: []
+  attestations: []

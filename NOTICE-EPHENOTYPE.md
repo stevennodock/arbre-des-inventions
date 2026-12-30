@@ -3,7 +3,7 @@
 Copyright (c) 2026 Steven Nodock
 SPDX-License-Identifier: LicenseRef-Ephenotype-0.4
 
-L'arbre des inventions de la glisse 1.0.0 est distribué sous la **Licence Éphénotype 0.4**. Ce document la présente pour ce projet.
+L'arbre des inventions de la glisse 1.1.0 est distribué sous la **Licence Éphénotype 0.4**. Ce document la présente pour ce projet.
 En cas de différence, le texte du fichier `LICENSE` l'emporte. English translation of the licence: `LICENSE.en.md`.
 
 ## L'œuvre
@@ -63,9 +63,9 @@ Droit français, tribunaux de Paris (art. 14 et annexe D). Ce choix n'empêche p
 
 ## Vérifier
 
-- Version : tag signé `ephen-v1.0.0`, clé `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAx4GFK0ZhDpfhe8brL5eQtC+Wo6UDDmCXF62Ly+MdUU`.
-- Contrôle complet : `ephenotype verifier . ephen-v1.0.0`
-- Rejouer le calcul : `ephenotype demontrer . --tag ephen-v1.0.0 --installer`
+- Version : tag signé `ephen-v1.1.0`, clé `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAx4GFK0ZhDpfhe8brL5eQtC+Wo6UDDmCXF62Ly+MdUU`.
+- Contrôle complet : `ephenotype verifier . ephen-v1.1.0`
+- Rejouer le calcul : `ephenotype demontrer . --tag ephen-v1.1.0 --installer`
 
 Une date prouve qu'un contenu existait, pas qu'il est vrai, sûr ou inventé par son signataire (art. 1.8).
 
@@ -84,8 +84,8 @@ Une date prouve qu'un contenu existait, pas qu'il est vrai, sûr ou inventé par
 ```yaml
 licence: LicenseRef-Ephenotype-0.4
 oeuvre: L'arbre des inventions de la glisse
-version: 1.0.0
-tag: ephen-v1.0.0
+version: 1.1.0
+tag: ephen-v1.1.0
 texte: LICENSE
 traduction_en: LICENSE.en.md
 trace: EPHENOTYPE.yml
