@@ -1,12 +1,12 @@
 # Crédits des photos
 
-Ces photos ne sont pas couvertes par la Licence Éphénotype. Chacune garde l'auteur et la licence indiqués ici. Elles ont été réduites, et recadrées en rond dans l'arbre. Leurs auteurs n'approuvent ni l'arbre ni le Techno-Dirt.
+Ces photos ne sont pas couvertes par la Licence Éphénotype. Chacune garde l'auteur et la licence indiqués ici. Elles ont été réduites, et recadrées en rond dans l'arbre. Les visages des photos « Planche de surf » et « Skateboard » ont été floutés. Leurs auteurs n'approuvent ni l'arbre ni le Techno-Dirt.
 
 | Invention | Fichier d'origine | Auteur | Licence |
 |---|---|---|---|
 | Dirtsurfer | [Dirtsurfer.jpg](https://commons.wikimedia.org/wiki/File:Dirtsurfer.jpg) | Salatgabel | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | Dirtsurfer, pièces | [Dirtsurfer_Parts_Annotated.jpg](https://commons.wikimedia.org/wiki/File:Dirtsurfer_Parts_Annotated.jpg) | B. Oglesby | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) |
-| Planche de surf | [Miranda León (cropped).jpg](https://commons.wikimedia.org/wiki/File:Miranda_Le%C3%B3n_%28cropped%29.jpg) | Miranda Leon Garavotte | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| Planche de surf | [photo d'origine](https://commons.wikimedia.org/wiki/File:Miranda_Le%C3%B3n_%28cropped%29.jpg) | Miranda Leon Garavotte | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | Bodysurf | [Rikki Gilbey bodysurfing cape solander, Australia, shot by by Ian Macdonald..jpg](https://commons.wikimedia.org/wiki/File:Rikki_Gilbey_bodysurfing_cape_solander,_Australia,_shot_by_by_Ian_Macdonald..jpg) | Bodysurfer2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | Bodyboard | [Denis johnson - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Denis_johnson_-_panoramio.jpg) | denjohnson | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | Skimboard | [Professional Skimboarder Blair Conklin Barreled in Cabo.jpg](https://commons.wikimedia.org/wiki/File:Professional_Skimboarder_Blair_Conklin_Barreled_in_Cabo.jpg) | TimL97 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) |
@@ -41,7 +41,7 @@ Ces photos ne sont pas couvertes par la Licence Éphénotype. Chacune garde l'au
 | Échasses et bâtons à ressort | [Pogo Stick.jpg](https://commons.wikimedia.org/wiki/File:Pogo_Stick.jpg) | Srd2005 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | Échasses à lames | [Powerskip Standard.jpg](https://commons.wikimedia.org/wiki/File:Powerskip_Standard.jpg) | Mmishak at English Wikipedia | Public domain |
 | Arc à poulies | [2013 FITA Archery World Cup - Women's individual compound - Semifinals - 18.jpg](https://commons.wikimedia.org/wiki/File:2013_FITA_Archery_World_Cup_-_Women%27s_individual_compound_-_Semifinals_-_18.jpg) | Pierre-Yves Beaudouin | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
-| Skateboard | [Nicholas Deconie frontside five-0 at Millennium Skate Park, Owl's Head Park.jpg](https://commons.wikimedia.org/wiki/File:Nicholas_Deconie_frontside_five-0_at_Millennium_Skate_Park,_Owl%27s_Head_Park.jpg) | Wil540 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| Skateboard | [photo d'origine](https://commons.wikimedia.org/wiki/File:Nicholas_Deconie_frontside_five-0_at_Millennium_Skate_Park,_Owl%27s_Head_Park.jpg) | Wil540 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | Speed-sail | [Speed-sail.jpg](https://commons.wikimedia.org/wiki/File:Speed-sail.jpg) | Original uploader was Grolix at fr.wikipedia | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) |
 | Longboard de route | [Bo Peep 2012 19.jpg](https://commons.wikimedia.org/wiki/File:Bo_Peep_2012_19.jpg) | The1keith | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | Snakeboard | [Snakeboard down.jpg](https://commons.wikimedia.org/wiki/File:Snakeboard_down.jpg) | Николайков Вячеслав | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |

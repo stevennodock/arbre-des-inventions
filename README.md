@@ -6,7 +6,9 @@ De la planche de surf au **Techno-Dirt** : une page sans limites qui place les i
 
 ## L'ouvrir
 
-Téléchargez le dépôt et ouvrez `index.html` dans un navigateur. Rien à installer, et la page marche sans internet.
+**En ligne :** <https://stevennodock.github.io/arbre-des-inventions/>
+
+Ou téléchargez le dépôt et ouvrez `index.html` dans un navigateur. Rien à installer, et la page marche sans internet.
 
 - Faites glisser pour vous déplacer, utilisez la molette ou deux doigts pour zoomer.
 - Cliquez sur une pastille pour lire l'histoire de l'invention, sa source et l'auteur de la photo.
